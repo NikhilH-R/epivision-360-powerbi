@@ -86,7 +86,33 @@ Simulation Data
 
 ## Dashboard Screenshots
 
-Dashboard screenshots will be added to this repository.
+
+### 1. Manchester Disease Simulation Intelligence
+
+![Manchester Disease Simulation Intelligence](screenshots/Manchester%20Disease%20Simulation%20Intelligence.png)
+
+---
+
+### 2. Scenario Impact Intelligence
+
+![Scenario Impact Intelligence](screenshots/Scenario%20Impact%20Intelligence.png)
+
+---
+
+### 3. Simulation Parameter & Uncertainty Analysis
+
+![Simulation Parameter and Uncertainty Analysis](screenshots/Simulation%20Parameter%20%26%20Uncertainty%20Analysis.png)
+
+---
+
+### 4. Highest Uncertainty Scenarios (CoV)
+
+![Highest Uncertainty Scenarios](screenshots/Highest%20Uncertainty%20Scenarios%20%28Cov%29.png)
+
+---
+
+
+
 
 ## Project Applications
 
